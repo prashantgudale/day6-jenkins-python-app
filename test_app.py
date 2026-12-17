@@ -7,7 +7,7 @@ class TestApp(unittest.TestCase):
     def test_welcome(self):
         self.assertEqual(
             welcome(),
-            "Hello from AWS DevOps Engineer!"
+            "Hello from prashant gudale!"
         )
 
 if __name__ == "__main__":
